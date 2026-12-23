@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f4f7fb;
+  --bg-surface: #ffffff;
+  --bg-elevated: #eef3f9;
+  --bg-code: #0f172a;
+  --border-subtle: #d6e0ec;
+  --border-strong: #9fb3cc;
+  --text-primary: #0c1b33;
+  --text-secondary: #3b4f6b;
+  --text-muted: #5c708c;
+  --accent-navy: #0e2a5c;
+  --accent-cyan: #0891b2;
+  --accent-cyan-soft: rgba(8, 145, 178, 0.12);
+  --accent-green: #059669;
+  --accent-amber: #d97706;
+  --accent-red: #dc2626;
+  --grid-line: rgba(14, 42, 92, 0.05);
+}
+
+.dark {
+  --bg-canvas: #09111f;
+  --bg-surface: #0f1a2e;
+  --bg-elevated: #15243e;
+  --bg-code: #080f1c;
+  --border-subtle: #1e3252;
+  --border-strong: #2d4a75;
+  --text-primary: #eaf1fb;
+  --text-secondary: #a8bdd8;
+  --text-muted: #7891b2;
+  --accent-navy: #1d4ed8;
+  --accent-cyan: #22d3ee;
+  --accent-cyan-soft: rgba(34, 211, 238, 0.14);
+  --accent-green: #10b981;
+  --accent-amber: #f59e0b;
+  --accent-red: #ef4444;
+  --grid-line: rgba(34, 211, 238, 0.045);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  scroll-behavior: smooth;
+}
+
+code, pre, .font-mono {
+  font-family: 'JetBrains Mono', 'Cascadia Code', 'Consolas', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pcb-grid {
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-cyan);
+}
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 2px;
+}
+
+/* Range sliders */
+input[type="range"] {
+  accent-color: var(--accent-cyan);
+}

@@ -1,0 +1,16 @@
+{
+  "name": "EmbeddedLab — CCS4207 Embedded Systems Platform",
+  "short_name": "EmbeddedLab",
+  "description": "Interactive Embedded Systems Programming learning and simulation platform for AASTMT (CCS4207)",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
